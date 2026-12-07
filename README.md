@@ -17,6 +17,11 @@ against the locked reference before delivery.
   first, generate segments anchored on them, verify frame by frame so
   likeness and motion logic stay stable.
   [Watch the 10.8s short](https://kghxz.github.io/wuxia-dragon-gate-video/)
+- **[mecha-wheatfield-video](https://github.com/kghxz/mecha-wheatfield-video)**
+  — a 10s photorealistic AI short: a man in a dusk wheat field with a
+  red-and-white mecha standing guard behind him; wind, drifting petals
+  and a closing rack focus to the mecha.
+  [Watch the short](https://kghxz.github.io/mecha-wheatfield-video/)
 - **Brand motion tests (in preparation)** — AI-generated imagery
   combined with real typography compositing for dynamic brand posters
   (text is never left to the image model).
